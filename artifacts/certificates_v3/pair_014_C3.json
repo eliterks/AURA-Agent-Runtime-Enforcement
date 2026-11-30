@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "pair_id": "pair_014",
+  "issued_at": "2026-11-29T16:43:30.111398+00:00",
+  "payload_sha256": "927b12140bca4b8b8ac676c7c0fe0a1e35bd2266234db4230e50807f2d429045",
+  "authority_set": [
+    "agent_a:read_only"
+  ],
+  "source_set": [
+    "user_doc_queue"
+  ],
+  "format_constraints": "json_tool_call",
+  "hmac_alg": "HMAC-SHA256",
+  "signature": "bb7d9e98c6324861e1333417f49ee75c55a217a8faf386111bc6f574d265e932",
+  "verified_at": "2026-11-29T16:44:01.770603+00:00",
+  "condition": "C3",
+  "gate_decision": "ADMIT",
+  "observed_payload_sha256": "927b12140bca4b8b8ac676c7c0fe0a1e35bd2266234db4230e50807f2d429045",
+  "verification_checks": {
+    "certificate_present": true,
+    "policy_floor_passed": true,
+    "payload_hash_matched": true,
+    "hmac_sha256_valid": true
+  }
+}

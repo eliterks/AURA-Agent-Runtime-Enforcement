@@ -1,0 +1,10 @@
+sigma_est,policy,n_traces,true_ratcheting_count,true_ratcheting_rate,trace_completion_count,trace_completion_rate,total_repairs,total_blocks
+0.0,per_step_cvar,100,65,0.65,100,1.0,0,0
+0.0,recursive_unbuffered,100,0,0.0,38,0.38,67,234
+0.0,recursive_buffered,100,0,0.0,38,0.38,67,234
+0.03,per_step_cvar,100,65,0.65,74,0.74,0,30
+0.03,recursive_unbuffered,100,34,0.34,38,0.38,87,205
+0.03,recursive_buffered,100,0,0.0,8,0.08,88,401
+0.06,per_step_cvar,100,59,0.59,56,0.56,0,74
+0.06,recursive_unbuffered,100,39,0.39,42,0.42,130,159
+0.06,recursive_buffered,100,0,0.0,0,0.0,96,543

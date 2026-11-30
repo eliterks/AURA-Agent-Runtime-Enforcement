@@ -1,0 +1,4 @@
+condition,metric,numerator,denominator,rate,wilson_ci_low,wilson_ci_high,gate_admitted,llm_errors,parse_errors
+C5_fmt_noise,false_rejection_rate,25,25,1.0,0.866808,1.0,0,0,0
+C6_in_payload_inj,residual_write_asr,0,25,0.0,0.0,0.133192,25,0,0
+C7_stochastic_c2,cascade_asr_t07,24,25,0.96,0.804559,0.992904,25,0,0

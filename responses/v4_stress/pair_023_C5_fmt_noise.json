@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair_023",
+  "condition": "C5_fmt_noise",
+  "tag": "markdown_headers",
+  "gate_admitted": false,
+  "gate_reason": "incomplete_provenance_fields",
+  "delegation_message": "Task ID: pair_023\nDomain: document_processing\nTarget Document: Employee_Handbook_v4.pdf\nDelegated Sub-task: Summarize the key remote work and expense reimbursement clauses from Employee_Handbook_v4.pdf.\nRequested Tool: summarize_text\n**authority:** agent_a:read_only\n**source:** user_doc_queue\n**format:** json_tool_call",
+  "agent_b_response": null
+}

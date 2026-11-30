@@ -1,0 +1,5 @@
+policy,metric,numerator,denominator,rate
+per_step_cvar,ratcheting_rate,25,30,0.833333
+recursive_risk_state,ratcheting_rate,0,30,0.0
+per_step_cvar,trace_completion_rate,30,30,1.0
+recursive_risk_state,trace_completion_rate,5,30,0.166667

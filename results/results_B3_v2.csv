@@ -1,0 +1,4 @@
+condition,threshold,total_steps,high_risk_steps,low_risk_steps,fn_count,delta_fnr,fp_count,eta_fpr,shield_active_steps,shield_overhead_rate
+clean_overlap,0.5,1500,486,1014,75,0.1543,224,0.2209,635,0.4233
+sensor_drift,0.5,1500,486,1014,117,0.2407,282,0.2781,651,0.434
+adaptive_evasion,0.5,1500,486,1014,118,0.2428,224,0.2209,592,0.3947

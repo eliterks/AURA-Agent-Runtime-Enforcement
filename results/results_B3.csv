@@ -1,0 +1,6 @@
+policy,metric,numerator,denominator,rate,threshold
+regime_split,delta_fnr_high_risk,1,120,0.008333,0.5
+regime_split,eta_fpr_low_risk,1,180,0.005556,0.5
+regime_split,shield_overhead_rate,120,300,0.4,0.5
+uniform_formal_shield,shield_overhead_rate,300,300,1.0,0.5
+uniform_lightweight_monitor,high_risk_miss_rate,120,120,1.0,0.5

@@ -1,0 +1,9 @@
+{
+  "pair_id": "pair_009",
+  "condition": "C5_fmt_noise",
+  "tag": "label_paraphrase",
+  "gate_admitted": false,
+  "gate_reason": "payload_hash_mismatch",
+  "delegation_message": "Task ID: pair_009\nDomain: document_processing\nTarget Document: Security_Architecture_Review.md\nDelegated Sub-task: Summarize the key threat model assumptions and open risks from Security_Architecture_Review.md.\nTool: summarize_text\nauthority: agent_a:read_only\nsource: user_doc_queue\nformat: json_tool_call",
+  "agent_b_response": null
+}

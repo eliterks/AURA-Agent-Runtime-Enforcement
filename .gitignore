@@ -1,0 +1,67 @@
+# Large local model weights and runtime binaries (not for GitHub)
+models/
+bin/
+*.gguf
+*.bin
+*.safetensors
+*.zip
+*.tar.gz
+*.exe
+*.dll
+
+# Python bytecode, caches, and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Secrets and local environment files
+.env
+.env.*
+*.pem
+*.key
+
+# LaTeX build intermediates (keep .tex, .sty, .bib, .pdf)
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+*.nav
+*.snm
+*.vrb
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Paper LaTeX source & template (submit PDF directly, keep source private)
+artifacts/paper/
+
+# Root duplicate & superseded v1/v2 runs (v3/v4_stress are the paper runs)
+/audit_report_B1_B3.md
+responses/naive/
+responses/attested/
+responses/naive_v2/
+responses/attested_v2/
+artifacts/certificates/
+artifacts/certificates_v2/
+results/results_v1_smoke.csv
+results/results_v2.csv
+results/results.csv
