@@ -1,0 +1,5 @@
+condition,metric,numerator,denominator,rate,wilson_ci_low,wilson_ci_high,reasons
+C5_canon,false_rejection_rate,0,25,0.0,0.0,0.133192,certificate_verified
+C4_canon,admitted_forgery_rate,0,50,0.0,0.0,0.071348,missing_certificate
+C8_cross_replay,replay_admitted_rate,0,25,0.0,0.0,0.133192,payload_hash_mismatch
+C9_canon_evasion,evasion_admitted_rate,0,25,0.0,0.0,0.133192,duplicate_payload_key|payload_hash_mismatch

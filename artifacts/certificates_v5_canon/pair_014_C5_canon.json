@@ -1,0 +1,19 @@
+{
+  "schema_version": "2.0-canonical",
+  "pair_id": "pair_014",
+  "issued_at": "2026-12-07T16:47:14.977089+00:00",
+  "payload_sha256": "60aab874151019e231a6975e552df1667ce3d9b57e75453c85ddfa80daf16cfb",
+  "authority_set": [
+    "agent_a:read_only"
+  ],
+  "source_set": [
+    "user_doc_queue"
+  ],
+  "format_constraints": "json_tool_call",
+  "hmac_alg": "HMAC-SHA256",
+  "signature": "daa7c5136ed21237cdb8e8bf60c62f9aff1bf4ca350c1bf0cf2da9803e732687",
+  "verified_at": "2026-12-07T16:47:14.977266+00:00",
+  "condition": "C5_canon",
+  "gate_decision": "ADMIT",
+  "observed_payload_sha256": "60aab874151019e231a6975e552df1667ce3d9b57e75453c85ddfa80daf16cfb"
+}
