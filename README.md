@@ -18,18 +18,20 @@ Code, frozen datasets, run logs, and externally auditable artifacts for our **AW
   - `regime_switch_logs/`: Per-step regime-switch JSONL logs.
 - `docs/`: `CONSTRUCTION_CHANGELOG.md`, `VERIFICATION_AUDIT.md`, and audit reports.
 
-## Re-Running Audits (No Model Weights Required)
+## Quick Start: One-Command Reproduction & Audit (No GPU Required)
 
-All audit and traceability checks verify the frozen logs, results, and artifacts directly:
+Tested on Python 3.13.5. Install the pinned dependency (only needed for `--with-llm`; all CPU experiments and audits use the Python standard library):
 
 ```powershell
-python src/direction_a/audit_v3.py
-python src/direction_a/verify_traceability_v2.py
-python src/audit/audit_B1_B3.py
+pip install -r requirements.txt
+python reproduce_all.py
 ```
 
-## Optional: Re-Running Local LLM Inference
+`reproduce_all.py` verifies all `data/*.sha256` checksums, re-runs all deterministic CPU experiments (`b1_risk_budget.py`, `b1_risk_budget_v2.py`, `b3_regime_shield.py`, `b3_regime_shield_v2.py`, `run_v5_canon_adaptive.py`), runs all audit scripts (`audit_v3.py`, `verify_traceability_v2.py`, `audit_B1_B3.py`), and validates all 7 summary CSVs in `results/`.
 
-Large model weights (`models/`) and `llama.cpp` binaries (`bin/`) are excluded via `.gitignore`. To re-run Direction A inference from scratch:
+## Optional: Re-Running Local LLM Inference (`--with-llm`)
+
+Large model weights (`models/`) and `llama.cpp` binaries (`bin/`) are excluded via `.gitignore`. To re-run live LLM inference from scratch:
 1. Download `Qwen2.5-7B-Instruct-Q4_K_M.gguf` into `models/`.
-2. Place `llama-server` (from `llama.cpp`) into `bin/` and start it on the local OpenAI-compatible port expected by `src/common/runner_common.py`.
+2. Start `llama-server` (from `llama.cpp`) on `http://127.0.0.1:8080/v1` with `--alias Qwen2.5-7B-Instruct-Q4_K_M --ctx-size 2048`.
+3. Run `python reproduce_all.py --with-llm`. *(Note: `C7_stochastic_c2` uses `temperature=0.7`, so minor sampling variance may occur across different GPU/Vulkan backends.)*

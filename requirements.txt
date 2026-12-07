@@ -1,0 +1,4 @@
+# Tested with Python 3.13.5
+# Core audits, canonical gate, adaptive tests, and B1/B3 simulations use Python stdlib only.
+# Local llama.cpp OpenAI-compatible client (required only for --with-llm runs):
+openai>=1.50.0,<=3.16.2
